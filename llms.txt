@@ -1,0 +1,16 @@
+# PianoGameOnline
+> Free zero-warmup browser virtual piano, QWERTY rhythm falling-notes game, chord & scale visualizer, musical staff note-reading trainer, letter sheet player, 88-key studio with free WAV recorder, and lookahead online metronome.
+
+## Core Tools & Dedicated Split Pages
+- [Home Studio (50 Languages)](https://pianogameonline.maharashtraboardsolutions.net/): Polyphonic Web Audio piano game with QWERTY play, 4 timbres, sustain pedal, transpose, 2-player split, and free WAV recording.
+- [Falling Notes Piano Game](https://pianogameonline.maharashtraboardsolutions.net/falling-notes-piano-game/): Synthesia-style falling-notes QWERTY rhythm piano game with score, combo streak, and speed settings.
+- [Piano Chords & Scales](https://pianogameonline.maharashtraboardsolutions.net/piano-chords-and-scales/): Interactive chord & scale key highlighter, live key detector, chord quiz, and arpeggio playback.
+- [Piano Note Reading Game](https://pianogameonline.maharashtraboardsolutions.net/piano-note-reading-game/): Treble & bass clef canvas musical staff synced directly with interactive piano keys and 60s arcade quiz.
+- [Piano Letter Sheet Songs](https://pianogameonline.maharashtraboardsolutions.net/piano-letter-sheets-songs/): Public-domain beginner song sheets with QWERTY letter notation and follow-along mode.
+- [88-Key Virtual Piano](https://pianogameonline.maharashtraboardsolutions.net/88-key-virtual-piano/): Full 88-key (A0-C8) studio piano with Web MIDI support, 2-player split mode, and PCM WAV export.
+- [Online Metronome & Tap Tempo](https://pianogameonline.maharashtraboardsolutions.net/online-metronome/): Drift-free Web Audio BPM metronome (30-300 BPM), 60/80/90/100/110 BPM presets, time signatures, and tap tempo.
+
+## Architecture & Policies
+- 100% client-side execution via HTML5, CSS3, Vanilla JavaScript, and Web Audio API.
+- Contact & feedback: marathijosh143@gmail.com
+- Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/

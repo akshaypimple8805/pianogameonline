@@ -1,0 +1,17 @@
+{
+  "name": "PianoGameOnline — Free Virtual Piano & Music Studio",
+  "short_name": "PianoGame",
+  "description": "Free browser piano game, QWERTY falling-notes rhythm mode, chord & scale finder, sight-reading trainer, letter sheets, 88-key studio & BPM metronome.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='12' y='16' width='12' height='34' rx='2' fill='%23ffffff'/%3E%3Crect x='26' y='16' width='12' height='34' rx='2' fill='%23ffffff'/%3E%3Crect x='40' y='16' width='12' height='34' rx='2' fill='%23ffffff'/%3E%3Crect x='21' y='16' width='8' height='21' rx='2' fill='%230284c7'/%3E%3Crect x='35' y='16' width='8' height='21' rx='2' fill='%230284c7'/%3E%3C/svg%3E",
+      "sizes": "64x64 192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

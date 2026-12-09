@@ -190,11 +190,11 @@
   function updateLiveBadges() {
     const arr = Array.from(heldMidis).sort((a, b) => a - b);
     if (liveNoteBadge) {
-      liveNoteBadge.textContent = arr.length ? `Note: ${arr.map(D.midiToName).join(" + ")}` : "Note: —";
+      liveNoteBadge.textContent = arr.length ? `Note: ${arr.map(D.midiToName).join(" + ")}` : "Note: -";
     }
     if (liveChordBadge) {
       const detected = D.identifyChord(arr);
-      liveChordBadge.textContent = detected ? `Chord: ${detected}` : "Chord: —";
+      liveChordBadge.textContent = detected ? `Chord: ${detected}` : "Chord: -";
     }
   }
 
@@ -560,7 +560,7 @@
     const tk = types[Math.floor(Math.random() * types.length)];
     quizTargetChord = `${D.NOTE_NAMES[r]} ${D.CHORD_TYPES[tk].label}`;
     keyElements.forEach((el) => el.classList.remove("is-chord", "is-target"));
-    if (chordInfoText) chordInfoText.textContent = `Quiz Score: ${chordScore} — Play on keyboard or keys: ${quizTargetChord}`;
+    if (chordInfoText) chordInfoText.textContent = `Quiz Score: ${chordScore} | Play on keyboard or keys: ${quizTargetChord}`;
   }
 
   function handleChordQuizCheck() {

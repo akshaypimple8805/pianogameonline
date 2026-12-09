@@ -1,16 +1,16 @@
 {
   "tagline": "Piano Online Gratuito & Sudioa Laroia",
-  "title": "PianoGameOnline — Piano Virtual Gratuito & Teclado Laroia",
+  "title": "PianoGameOnline | Piano Virtual Gratuito & Teclado Laroia",
   "description": "Eguneroako piano-a jartzea komputaraz edo telefonoan, download gabe. QWERTY falling-notes larpen bidea, chord & scale aurkitu, staff note quiz, letter sheets & WAV recorder ditu.",
   "kicker": "100% Gratuita • Lag Zeroa • Keyboard & Touch-a Erabili",
   "h1": "Piano Online Gratuita eta Teclado Virtuala",
-  "subtitle": "Instant browser grand piano-a QWERTY keyboard-a, touch screen-a edo USB MIDI-a jartzea—falling-notes rhythm mode-a, chord trainer-a, note reading quiz-a eta free WAV export-a ditu.",
+  "subtitle": "Instant browser grand piano-a QWERTY keyboard-a, touch screen-a edo USB MIDI-a jartzea, falling-notes rhythm mode-a, chord trainer-a, note reading quiz-a eta free WAV export-a ditu.",
   "nav_home": "Casa",
   "nav_tools": "Piano Modes",
   "nav_guides": "Irudiak",
   "nav_contact": "Kontaktua",
-  "intro": "PianoGameOnline fastu eta sign-up gabe browser-pianoki da, berean dauden legako web keyboard-ren frustrazioak fixatzeko—no 5-second warmup splash, no hidden paywall blocking WAV recording, eta no 16px squished mobile keys. Cleanan pasatzen da Free-Play Grand Piano, Falling-Notes QWERTY Game, Chord & Scale Trainer, Musical Staff Quiz, Letter Sheet Songs eta Precision Metronome berean irudikatutako light-first page-an.",
-  "guide_capsule": "Direct Answer: Z–M (C3 octave) edo touch screen-a ikasi biakman ivory key-ak; eta Q–P (C4–E5 octave) komputar keyboard-a eguneratzeko instant Web Audio grand piano sound-a—Space Sustain pedal-ak erabili, tabak pasatzeko Falling Notes edo Chords-entzat, eta .WAV recordings-a gratuita accounts gabe eksportatu.",
+  "intro": "PianoGameOnline fastu eta sign-up gabe browser-pianoki da, berean dauden legako web keyboard-ren frustrazioak fixatzeko, no 5-second warmup splash, no hidden paywall blocking WAV recording, eta no 16px squished mobile keys. Cleanan pasatzen da Free-Play Grand Piano, Falling-Notes QWERTY Game, Chord & Scale Trainer, Musical Staff Quiz, Letter Sheet Songs eta Precision Metronome berean irudikatutako light-first page-an.",
+  "guide_capsule": "Direct Answer: Z–M (C3 octave) edo touch screen-a ikasi biakman ivory key-ak; eta Q–P (C4–E5 octave) komputar keyboard-a eguneratzeko instant Web Audio grand piano sound-a, Space Sustain pedal-ak erabili, tabak pasatzeko Falling Notes edo Chords-entzat, eta .WAV recordings-a gratuita accounts gabe eksportatu.",
   "sec2_h3": "2. Polyphonic Web Audio Synthesis &amp; 440 Hz Concert Tuning",
   "sec3_h3": "3. Playable Touch Octaves on Phones &amp; Instant USB MIDI Support",
   "guide_h2": "Kompleto Iraupena Piano Online Jokoerakoan, QWERTY Kide Mapak eta Moduak",
@@ -36,7 +36,7 @@
   "a1": "'Press the bottom row Z, X, C, V, B, N, M for white keys C3 through B3 (with S, D, G, H, J for sharps), and Q, W, E, R, T, Y, U, I, O, P for C4 through E5 (with number keys 2, 3, 5, 6, 7, 9, 0 for sharps). Hold Spacebar anytime for the Sustain pedal.'",
   "why_h2": "Pianistak eta muliekak PianoGameOnline txantzen dute",
   "why_2": "100% navegador Web Audio precision (<15ms latency) eta drift-free ±1ms metronomo laguntza-programatzeak.",
-  "why_3": "50 hizkuntza batean static HTML pre-renderatuta eta Service Worker caching off-line.",
+  "why_3": "72 hizkuntza batean static HTML pre-renderatuta eta Service Worker caching off-line.",
   "q1": "Zein moduan komputar keyboardea erabiliz piano-online kanpa egiten duzu?",
   "q2": "Ezin da PianoGameOnline 100% gratis deskargatzea edo signu-egin gabe?",
   "a2": "Baldetakin harrapena, .WAV audioreko kompresatutako ez dagoen playetan, jokoan burtzeko edo logea beharrezkoa, web-etan luke guztia librea. Erakutsi dena: biakortutako kantak, falling-notes game trk, chord/scale drill, staff quiz, letter sheet song eta uncompressed .WAV audio recording. Semua librea web-etan luke, instalak edo login prompts gabe.",
@@ -61,6 +61,6 @@
   "btn_rec": "Record Free WAV",
   "btn_replay": "Atzera",
   "btn_dl_wav": ".WAZKO Ireki",
-  "privacy_sla": "100% navegador Web Audio sintesi — zero espera de calentamiento, cero subidas de audio, y exportación de WAZ gratuita.",
-  "ad_reserve": "Sponsor / AdSense Puntuazio Zubi Hasierako (Abian Tecladoa — Zero Desplazamendua)"
+  "privacy_sla": "100% navegador Web Audio sintesi: zero espera de calentamiento, cero subidas de audio, y exportación de WAZ gratuita.",
+  "ad_reserve": "Sponsor / AdSense Puntuazio Zubi Hasierako (Abian Tecladoa, Zero Desplazamendua)"
 }

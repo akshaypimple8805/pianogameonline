@@ -62,5 +62,6 @@
   "btn_replay": "Spila aftur",
   "btn_dl_wav": "Nedlast .WAV",
   "privacy_sla": "100% vafræðisýning í Web Audio: engin oppvarp, engin álysingarupplýsingar, og fritt WAV-útbreiðsla",
-  "ad_reserve": "Sponsor / AdSense klárað svæði (neðri lykill, niðurstaða skjámsveitu)"
+  "ad_reserve": "Sponsor / AdSense klárað svæði (neðri lykill, niðurstaða skjámsveitu)",
+  "btn_nr_start": "Byrja 60 sekúndu arkíðakvís"
 }

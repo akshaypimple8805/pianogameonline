@@ -62,5 +62,6 @@
   "btn_replay": "Ponovi",
   "btn_dl_wav": "Preuzmi .WAV",
   "privacy_sla": "100% preglednik Web Audio sinteza: nula čekanja pri prikupljanju, nula uploadova zvuka i besplatni izlaz .WAV.",
-  "ad_reserve": "Sponzor / AdSense Slučajna pozicija (Ispod klavijature, Nula pomicanja layouta)"
+  "ad_reserve": "Sponzor / AdSense Slučajna pozicija (Ispod klavijature, Nula pomicanja layouta)",
+  "btn_nr_start": "Pokreni 60s Arcade Quiz"
 }

@@ -62,5 +62,6 @@
   "btn_replay": "Opakovat",
   "btn_dl_wav": "Stáhnout .WAV",
   "privacy_sla": "100% prohlížečová syntéza Web Audio: žádný počáteční čekání, žádné nahrávání audio a zdarma export .WAV",
-  "ad_reserve": "Sponzor / Slot pro AdSense (pod klávesnicí, nulový posun rozložení)"
+  "ad_reserve": "Sponzor / Slot pro AdSense (pod klávesnicí, nulový posun rozložení)",
+  "btn_nr_start": "Spustit 60sekundový arkádový kvíz"
 }

@@ -62,5 +62,6 @@
   "btn_replay": "重播",
   "btn_dl_wav": "下载 .WAV",
   "privacy_sla": "100% 浏览器 Web Audio 合成: 零启动等待，零音频上传，免费.WAV导出。",
-  "ad_reserve": "赞助 / AdSense 准备好插槽（键盘下方, 零布局位移）"
+  "ad_reserve": "赞助 / AdSense 准备好插槽（键盘下方, 零布局位移）",
+  "btn_nr_start": "开始60秒街机问答"
 }

@@ -62,5 +62,6 @@
   "btn_replay": "លេងវិញ",
   "btn_dl_wav": "ទាញយក .WAV",
   "privacy_sla": "សម្រាប់ 100% ក្នុង browser Web Audio synthesis: គ្មានការរង់ចាំ wait, គ្មាន audio uploads, និង free WAV export.",
-  "ad_reserve": "ចម្លងអាសន្ន / AdSense ប្រើប្រាស់ (ក្រោយ Keyboard, គ្មាន Layout Shift)"
+  "ad_reserve": "ចម្លងអាសន្ន / AdSense ប្រើប្រាស់ (ក្រោយ Keyboard, គ្មាន Layout Shift)",
+  "btn_nr_start": "ចាប់ផ្តើមសម្ភាសន៍អាកាដេយ 60វីនាទី"
 }

@@ -62,5 +62,6 @@
   "btn_replay": "Ponów",
   "btn_dl_wav": "Pobierz .WAV",
   "privacy_sla": "100% synteza audio w przeglądarce Web Audio: zero czekanie na rozruch, zero przesyłania plików audio i darmowy eksport .WAV",
-  "ad_reserve": "Przestrzeń reklamowa / AdSense Ready Slot (Poniżej klawiatury, Zero przesunięcie układu)"
+  "ad_reserve": "Przestrzeń reklamowa / AdSense Ready Slot (Poniżej klawiatury, Zero przesunięcie układu)",
+  "btn_nr_start": "Start 60-sekundowego quizu arcade"
 }

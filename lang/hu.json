@@ -62,5 +62,6 @@
   "btn_replay": "Újra játszani",
   "btn_dl_wav": ".WAV letöltése",
   "privacy_sla": "100% böngésző Web Audio szintézise: nulla melegőzési várakozás, nulla audio feltöltés, ingyenes WAV export.",
-  "ad_reserve": "Sponszor / AdSense kész hely (Az űrlap alatt, nulla elmozdulás)"
+  "ad_reserve": "Sponszor / AdSense kész hely (Az űrlap alatt, nulla elmozdulás)",
+  "btn_nr_start": "60 másodperces arcade kvíz indítása"
 }

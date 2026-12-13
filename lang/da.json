@@ -62,5 +62,6 @@
   "btn_replay": "Gentag",
   "btn_dl_wav": "Download .WAV",
   "privacy_sla": "100% browser Web Audio syntese: nul opvarmningstid, ingen lydupload, og gratis WAV-eksport.",
-  "ad_reserve": "Sponsor / AdSense klar plads (under tastaturet, nul layoutforskydning)"
+  "ad_reserve": "Sponsor / AdSense klar plads (under tastaturet, nul layoutforskydning)",
+  "btn_nr_start": "Start 60-sekunders arkadequiz"
 }

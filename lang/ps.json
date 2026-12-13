@@ -62,5 +62,6 @@
   "btn_replay": "دوباره",
   "btn_dl_wav": ".WAV د لود کړئ",
   "privacy_sla": "100% براوزر Web Audio سنتېز: وړاندې کولې waits نه، وړاندې کولې audio uploads نه، او مفت WAV export.",
-  "ad_reserve": "سپونسر / AdSense راټولې (کلیدبورد په نښه، لېټول لېټول شوی)"
+  "ad_reserve": "سپونسر / AdSense راټولې (کلیدبورد په نښه، لېټول لېټول شوی)",
+  "btn_nr_start": "60s آركیډ کويز ستارت کړئ"
 }

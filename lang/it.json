@@ -62,5 +62,6 @@
   "btn_replay": "Riproduci",
   "btn_dl_wav": "Scarica .WAV",
   "privacy_sla": "Sintesi audio al 100% nel browser Web Audio: nessun attesa di riscaldamento, nessun upload audio e esportazione WAV gratuita.",
-  "ad_reserve": "Slot Pubblicitario / AdSense Ready (Sotto la Tastiera, Zero Spostamento Layout)"
+  "ad_reserve": "Slot Pubblicitario / AdSense Ready (Sotto la Tastiera, Zero Spostamento Layout)",
+  "btn_nr_start": "Avvia Quiz Arcade 60s"
 }

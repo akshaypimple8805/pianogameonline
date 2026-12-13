@@ -62,5 +62,6 @@
   "btn_replay": "Replay",
   "btn_dl_wav": "Descarregar .WAV",
   "privacy_sla": "Síntesi d'àudio Web Audio al navegador 100%: cap afegeiment de càrrega, cap pujada d'àudio i exportació WAV gratuïta.",
-  "ad_reserve": "Espai reservat per a patrocinador / AdSense (Abajo del teclat, Desplaçament de disposició zero)"
+  "ad_reserve": "Espai reservat per a patrocinador / AdSense (Abajo del teclat, Desplaçament de disposició zero)",
+  "btn_nr_start": "Inicia el qüestionari arcade de 60s"
 }

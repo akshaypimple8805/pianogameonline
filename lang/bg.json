@@ -62,5 +62,6 @@
   "btn_replay": "Повтор",
   "btn_dl_wav": "Изтегли .WAV",
   "privacy_sla": "100% браузър Web Audio синтез: нула време за инициализация, нула качване на аудио и безплатен експорт WAV",
-  "ad_reserve": "Рекламно място за спонсори / AdSense (Под klaviatura, Нула смяна на layout)"
+  "ad_reserve": "Рекламно място за спонсори / AdSense (Под klaviatura, Нула смяна на layout)",
+  "btn_nr_start": "Старт 60с Аркадна викторина"
 }

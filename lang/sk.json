@@ -62,5 +62,6 @@
   "btn_replay": "Prehrávať",
   "btn_dl_wav": "Stiahnuť .WAV",
   "privacy_sla": "100% prehliadačová syntéza Web Audio: žiadny čas na načítanie, žiadne nahrávky audio a export voľného .WAV.",
-  "ad_reserve": "Miestosponzor / AdSense Ready Slot (Pod klaviatúrou, Žiadna zmena usporiadania)"
+  "ad_reserve": "Miestosponzor / AdSense Ready Slot (Pod klaviatúrou, Žiadna zmena usporiadania)",
+  "btn_nr_start": "Spustiť 60s Arcade Quiz"
 }

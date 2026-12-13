@@ -62,5 +62,6 @@
   "btn_replay": "Herhalen",
   "btn_dl_wav": ".WAV Downloaden",
   "privacy_sla": "100% browser Web Audio synthese: geen opwarmtijd wachten, geen audio uploads, en gratis .WAV exporteren.",
-  "ad_reserve": "Sponsor / AdSense Klaar Plaats (Onder Toetsenbord, Nul Layout Verschuiving)"
+  "ad_reserve": "Sponsor / AdSense Klaar Plaats (Onder Toetsenbord, Nul Layout Verschuiving)",
+  "btn_nr_start": "Start 60 seconden arcade quiz"
 }

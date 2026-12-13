@@ -62,5 +62,6 @@
   "btn_replay": "Wiederholen",
   "btn_dl_wav": ".WAV herunterladen",
   "privacy_sla": "100% Browser-Web-Audio-Synthese: kein Warmlauf, keine Audio-Uploads und kostenlose WAV-Exportierung.",
-  "ad_reserve": "Sponsor / AdSense-Bereitstellungsplatz (unter der Tastatur, kein Layout-Shift)"
+  "ad_reserve": "Sponsor / AdSense-Bereitstellungsplatz (unter der Tastatur, kein Layout-Shift)",
+  "btn_nr_start": "60s Arcade-Quiz starten"
 }

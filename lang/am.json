@@ -62,5 +62,6 @@
   "btn_replay": "'Replay'",
   "btn_dl_wav": "'Download .WAV'",
   "privacy_sla": "'100% browser Web Audio synthesis: zero warmup wait, zero audio uploads, and free WAV export.'",
-  "ad_reserve": "'Sponsor / AdSense Ready Slot (Below Keyboard, Zero Layout Shift)'"
+  "ad_reserve": "'Sponsor / AdSense Ready Slot (Below Keyboard, Zero Layout Shift)'",
+  "btn_nr_start": "ጀምር 60ሰከንድ አርካድ ክብስ"
 }

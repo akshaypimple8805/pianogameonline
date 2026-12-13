@@ -62,5 +62,6 @@
   "btn_replay": "Återspela",
   "btn_dl_wav": ".WAV-fil nerladdning",
   "privacy_sla": "100% webbläsar Web Audio-syntes: noll uppvärmningstid, noll ljuduppladdningar, och gratis .WAV-export.",
-  "ad_reserve": "Sponsör / AdSense-reklamplats (Under tangentbord, Noll Layout-skift)"
+  "ad_reserve": "Sponsör / AdSense-reklamplats (Under tangentbord, Noll Layout-skift)",
+  "btn_nr_start": "Starta 60s Arcade Quiz"
 }

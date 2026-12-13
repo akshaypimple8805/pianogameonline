@@ -62,5 +62,6 @@
   "btn_replay": "Paskartoti",
   "btn_dl_wav": "Atsisiųsti .WAV",
   "privacy_sla": "100% naršyklės Web Audio sintezė: nuliūnas įkelties laikas, nuliūnas audio failų siunčiai ir nemokamas .WAV eksportas.",
-  "ad_reserve": "Sponsor / AdSense Gamina Vietovė (Žemiau klaviatūros, Nulinis layout keitimas)"
+  "ad_reserve": "Sponsor / AdSense Gamina Vietovė (Žemiau klaviatūros, Nulinis layout keitimas)",
+  "btn_nr_start": "Pradėti 60s Arcade Quiz"
 }

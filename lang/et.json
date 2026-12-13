@@ -62,5 +62,6 @@
   "btn_replay": "Taaskäivitus",
   "btn_dl_wav": ".WAV alla laadimine",
   "privacy_sla": "%s veebi Web Audio sünteesis: noll alustusmootor, noll audio laadimised ja tasuta .WAV eksport.",
-  "ad_reserve": "%s Mainise / AdSense valmis koha (Alla klaver, Nõrgete muutuse ebamõõde)"
+  "ad_reserve": "%s Mainise / AdSense valmis koha (Alla klaver, Nõrgete muutuse ebamõõde)",
+  "btn_nr_start": "Alusta 60s Arcade viktoriini"
 }

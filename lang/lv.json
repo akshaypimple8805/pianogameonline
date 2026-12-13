@@ -62,5 +62,6 @@
   "btn_replay": "Atkārtot",
   "btn_dl_wav": "Lejupielādēt .WAV",
   "privacy_sla": "100% pārlūka Web Audio sintēze: nulle sākuma gaidīšana, nulle audios augšupielāde un brīvā .WAV eksportēšana.",
-  "ad_reserve": "Sponsors / AdSense Gatavais slēdzienis (Lejā klaviatūrai, nulle layout izmaiņa)"
+  "ad_reserve": "Sponsors / AdSense Gatavais slēdzienis (Lejā klaviatūrai, nulle layout izmaiņa)",
+  "btn_nr_start": "Sākt 60s Arcade kvīzu"
 }

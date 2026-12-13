@@ -62,5 +62,6 @@
   "btn_replay": "Muli",
   "btn_dl_wav": "I-download .WAV",
   "privacy_sla": "100% pagsasaka ng Web Audio sa browser: walang paghihintay ng init, walang pag-upload ng audio, at libre ang export ng WAV.",
-  "ad_reserve": "Ready Slot ng Sponsor / AdSense (Sa Ilalim ng Keyboard, Walang Pagbago ng Layout)"
+  "ad_reserve": "Ready Slot ng Sponsor / AdSense (Sa Ilalim ng Keyboard, Walang Pagbago ng Layout)",
+  "btn_nr_start": "Simulan ang 60s Arcade Quiz"
 }

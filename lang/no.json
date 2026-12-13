@@ -62,5 +62,6 @@
   "btn_replay": "Gjenafspill",
   "btn_dl_wav": ".WAV Last ned",
   "privacy_sla": "100% nettleser Web Audio syntese: null oppvarmingsventetid, null lydlast, og gratis .WAV-eksport.",
-  "ad_reserve": "Sponsor / AdSense Klar Plassering (Under Tastatur, Null Layout Skift)"
+  "ad_reserve": "Sponsor / AdSense Klar Plassering (Under Tastatur, Null Layout Skift)",
+  "btn_nr_start": "Start 60s Arcade-quiz"
 }

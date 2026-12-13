@@ -62,5 +62,6 @@
   "btn_replay": "Vraćanje",
   "btn_dl_wav": "Preuzmi .WAV",
   "privacy_sla": "100% pregledni Web Audio sintez: nula pričekivanja zagrevanja, nula audio upload-ova i slobodni export .WAV",
-  "ad_reserve": "Sponsor / AdSense Slojt (ispod tipkovnice, nula pomicanja poziciona)"
+  "ad_reserve": "Sponsor / AdSense Slojt (ispod tipkovnice, nula pomicanja poziciona)",
+  "btn_nr_start": "Покрени 60с Аркадни Квиз"
 }

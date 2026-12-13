@@ -62,5 +62,6 @@
   "btn_replay": "Toista uudelleen",
   "btn_dl_wav": ".WAV-tiedoston lataus",
   "privacy_sla": "100% selaimen Web Audio -synteesi: nolla lämmitysviive, nolla äänitiedoston lähetystä ja ilmainen .WAV-vienti.",
-  "ad_reserve": "Sponsori / AdSense valmis paikka (näppäimistön alapuolella, nolla asettelun siirtymä)"
+  "ad_reserve": "Sponsori / AdSense valmis paikka (näppäimistön alapuolella, nolla asettelun siirtymä)",
+  "btn_nr_start": "Aloita 60 sekunnin arcade-visa"
 }

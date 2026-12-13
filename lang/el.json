@@ -62,5 +62,6 @@
   "btn_replay": "Αναπαύση",
   "btn_dl_wav": "Κατέβασμα .WAV",
   "privacy_sla": "100% browser Web Audio synthesis: μηδενική περιμένει warmup, μηδενική ανεβάσιση ή download ήχου, και δωρεάν εξαγωγή WAV",
-  "ad_reserve": "Ρομπότ / AdSense έτοιμη θέση (κάτω από το πιάτο, μηδενική μετατόπιση διάταξης)"
+  "ad_reserve": "Ρομπότ / AdSense έτοιμη θέση (κάτω από το πιάτο, μηδενική μετατόπιση διάταξης)",
+  "btn_nr_start": "Έναρξη 60s Arcade Quiz"
 }

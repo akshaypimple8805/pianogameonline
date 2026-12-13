@@ -62,5 +62,6 @@
   "btn_replay": "Reproducir",
   "btn_dl_wav": "Descargar .WAV",
   "privacy_sla": "Síntesis de audio Web Audio 100% en el navegador: sin tiempo de espera al calentar, sin subidas de audio y exportación gratuita de WAV.",
-  "ad_reserve": "Espacio Patrocinado / AdSense Listo (Abajo del Teclado, Sin Desplazamiento de Layout)"
+  "ad_reserve": "Espacio Patrocinado / AdSense Listo (Abajo del Teclado, Sin Desplazamiento de Layout)",
+  "btn_nr_start": "Iniciar Quiz Arcade de 60 segundos"
 }

@@ -62,5 +62,6 @@
   "btn_replay": "Lại chơi",
   "btn_dl_wav": "Tải .WAV",
   "privacy_sla": "Sự tổng hợp âm thanh Web Audio 100% trên trình duyệt: chờ khởi đầu 0 giây, không tải file âm thanh, xuất WAV miễn phí.",
-  "ad_reserve": "Vị trí đăng bảo trợ / AdSense (Dưới bàn phím, Không thay đổi bố cục)"
+  "ad_reserve": "Vị trí đăng bảo trợ / AdSense (Dưới bàn phím, Không thay đổi bố cục)",
+  "btn_nr_start": "Bắt đầu Trò chơi Arcade 60 giây"
 }

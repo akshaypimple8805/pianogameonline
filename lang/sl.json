@@ -62,5 +62,6 @@
   "btn_replay": "Ponovno igri",
   "btn_dl_wav": "Prenesi .WAV",
   "privacy_sla": "100% brskalnik Web Audio sinteza: ni čakanja pri ogrevanju, ni zvočnega nalaganja in brezplačna izvoz .WAV datotek.",
-  "ad_reserve": "Mesto za sponsoriranje / AdSense (Pod klavijo, ni pomikanja razlage)"
+  "ad_reserve": "Mesto za sponsoriranje / AdSense (Pod klavijo, ni pomikanja razlage)",
+  "btn_nr_start": "Začni 60s Arcade Quiz"
 }

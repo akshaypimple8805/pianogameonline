@@ -62,5 +62,6 @@
   "btn_replay": "재생",
   "btn_dl_wav": ".WAV 다운로드",
   "privacy_sla": "100% 브라우저 Web Audio 합성: 웜업 대기 없음, 오디오 업로드 없음, 무료 WAV 내보내기 지원.",
-  "ad_reserve": "(아래 키보드, 레이아웃 이동 없음) 스폰서 / AdSense 준비 슬롯"
+  "ad_reserve": "(아래 키보드, 레이아웃 이동 없음) 스폰서 / AdSense 준비 슬롯",
+  "btn_nr_start": "60초 아케이드 퀴즈 시작"
 }

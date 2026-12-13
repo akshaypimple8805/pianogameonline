@@ -60,27 +60,23 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Privacy Policy</h1>
-      <p><em>Effective Date: December 9, 2026 &bull; Last updated: December 9, 2026</em></p>
-      <p>Your privacy matters on <strong>PianoGameOnline</strong> (<code>https://pianogameonline.maharashtraboardsolutions.net/</code>). This policy clarifies what stays inside your browser and how Google advertising and standard web server logs work.</p>
-
-      <h2>1. 100% Client-Side Audio, Recordings &amp; MIDI</h2>
-      <p>All piano synthesis, falling-notes game scoring, chord lookups, and uncompressed <code>.wav</code> audio recordings happen strictly inside your browser's local memory. We never transmit or store recorded songs, keystrokes, or MIDI device data on any backend server. Theme preference (<code>piano_theme_v1</code>) is saved locally inside <code>localStorage</code> solely on your device.</p>
-
-      <h2>2. Google AdSense &amp; Third-Party Cookies</h2>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies (including the DoubleClick DART cookie) to serve ads based on a visitor's prior visits to this website or other websites.</li>
-        <li>Learn how Google uses information from partner sites here: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
-        <li>You may opt out of personalized advertising anytime via <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
-      </ul>
-
-      <h2>3. GDPR / EEA / UK &amp; CCPA / CPRA Rights</h2>
-      <p>Visitors in the EEA, UK, or California have the right to request access, correction, or deletion of any personal communication emailed to us, and to opt out of personalized ad tracking via browser controls or Google Ads Settings. We do not sell personal information.</p>
-
-      <h2>4. Children's Privacy (COPPA)</h2>
-      <p>PianoGameOnline is a family-friendly educational tool that collects no user accounts or personal data from children under 13. Email <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> with any privacy inquiry.</p>
-    </section>
+<style>
+.pno-leg{padding-block:8px 18px}
+.pno-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#f0f9ff);color:var(--accent,#0284c7);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.pno-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.pno-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.pno-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.pno-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.pno-field input,.pno-field select,.pno-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.pno-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card pno-leg">
+  <span class="pno-tag">Audio Synthesizer Privacy</span>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Our virtual piano requires zero microphone access, never records keystrokes to external servers, and stores only local UI theme or octave preferences inside browser storage.</p>
+  <p><strong>Google AdSense, GDPR, CCPA &amp; COPPA:</strong> Third-party vendors including Google serve ads with cookies (<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Partner Sites</a>; opt out at <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>). We sell zero personal data, delete voluntary support messages sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> on GDPR request, and comply with COPPA (&lt; 13).</p>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

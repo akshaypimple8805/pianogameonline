@@ -60,23 +60,26 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>About Us | PianoGameOnline</h1>
-      <p><em>Last updated: December 9, 2026</em></p>
-      <p><strong>PianoGameOnline</strong> (<code>https://pianogameonline.maharashtraboardsolutions.net/</code>) is built and maintained by <strong>Akshay Pimple</strong>, an independent web tool maker. I built PianoGameOnline after testing legacy virtual pianos that blocked keyboards behind 5-second loading splashes, $5/month paywalls for simple recordings, or floating video ads.</p>
-
-      <h2>1. Audio Synthesis &amp; Engineering Methodology</h2>
-      <p>Every keystroke runs 100% locally in your browser using the standard Web Audio API (A4 = 440 Hz equal temperament), pairing multi-harmonic envelopes with DynamicsCompressor protection so chords never clip. Time-critical features, such as our Falling-Notes Rhythm Game and Online Metronome, rely on hardware audio-clock lookahead scheduling and Canvas rendering rather than jittery timers.</p>
-
-      <h2>2. Touch &amp; Accessibility First</h2>
-      <p>Squeezing 88 keys onto smartphone viewports shrinks keys to ~16px wide. On mobile devices under 640px wide, PianoGameOnline automatically scales to 2 playable 46px octaves with thumb-friendly octave shifting, while preserving full 88-key range and USB Web MIDI support on desktop browsers.</p>
-
-      <h2>3. Zero Tracking &amp; Transparent Advertising</h2>
-      <p>We never record or upload microphone input, MIDI performances, or saved recordings to external servers. To keep every mode free forever (including uncompressed PCM <code>.wav</code> downloads), the site supports standard display advertising (Google AdSense) placed strictly below the interactive instrument so layouts never jump mid-song.</p>
-
-      <h2>4. Developer Profile &amp; Corrections</h2>
-      <p>Found a tuning bug, timing glitch, or translation mistake? Reach me directly at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (<a href="/contact/">Contact Page</a>) or explore my work: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>
-    </section>
+<style>
+.pno-leg{padding-block:8px 18px}
+.pno-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#f0f9ff);color:var(--accent,#0284c7);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.pno-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.pno-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.pno-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.pno-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.pno-field input,.pno-field select,.pno-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.pno-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card pno-leg">
+  <span class="pno-tag">Web Audio API Synthesizer</span>
+  <h1>How PianoGameOnline Generates Zero-Latency Keys in Any Browser</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Downloading giant sample packs just to test chords or practice melodies wastes time. Created by <strong>Akshay Pimple</strong>, <strong>PianoGameOnline</strong> (<code>https://pianogameonline.maharashtraboardsolutions.net/</code>) synthesizes equal-temperament musical pitches (<code>A4 = 440 Hz</code>) directly with the native Web Audio API so desktop QWERTY keyboards, multi-touch tablets, and rhythm modes respond cleanly across 72 languages.</p>
+  <div class="pno-grid">
+    <div class="pno-card"><h3>Zero Sample Bloat &amp; Polyphony</h3><p>Multi-oscillator envelopes, sustain simulation, metronome beat pacing, and note labels render directly in browser memory.</p></div>
+    <div class="pno-card"><h3>Free Ad-Supported Maintenance</h3><p>Maintained free via Google AdSense. Contact <a href="/contact/">Support</a> or <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h SLA). Profiles: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p></div>
+  </div>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

@@ -65,7 +65,7 @@
       const body = encodeURIComponent(`${message}\n\nSubmitted from: ${window.location.href}`);
       formResult.textContent = `Thank you, ${name}! Your feedback is ready. `;
       const link = document.createElement("a");
-      link.href = `mailto:marathijosh143@gmail.com?subject=${subject}&body=${body}`;
+      link.href = `mailto:kpimple234+piano@gmail.com?subject=${subject}&body=${body}`;
       link.textContent = "Click here to send via your email app";
       formResult.appendChild(link);
       formResult.appendChild(document.createTextNode("."));

@@ -12,5 +12,5 @@
 
 ## Architecture & Policies
 - 100% client-side execution via HTML5, CSS3, Vanilla JavaScript, and Web Audio API.
-- Contact & feedback: kpimple234+piano@gmail.com
+- Contact & feedback: marathijosh143@gmail.com
 - Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/
